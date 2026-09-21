@@ -6,7 +6,6 @@ Latihan portal berita dengan pagination, infinite scroll, pull-to-refresh, dan h
 - `lib/main.dart`: sudah jadi, jangan diubah. Berisi UI + state handling.
 - `lib/models/post_model.dart`: template, 1 TODO (`fromJson`).
 - `lib/services/api_service.dart`: template, TODO(1)–TODO(4) (`BaseOptions`, `LogInterceptor`, `_dio.get`, `_handleDioError`).
-- `lib-dev/`: kunci jawaban dosen, di-`gitignore` sehingga tidak ikut ter-upload.
 
 ## Cara Pakai
 
