@@ -62,3 +62,4 @@ Latihan portal berita dengan pagination, infinite scroll, pull-to-refresh, dan h
 - Cek versi: `flutter --version`
 - `flutter pub get` gagal → cek `environment.sdk` di `pubspec.yaml`.
 - Error aneh setelah ganti Flutter → `flutter clean`, hapus `build/` dan `.dart_tool/`, lalu `flutter pub get` ulang.
+# pmp_t2
